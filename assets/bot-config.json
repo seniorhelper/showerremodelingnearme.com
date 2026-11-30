@@ -1,0 +1,224 @@
+{
+ "character": {
+  "name": "Pearl",
+  "role": "Shower planning helper",
+  "greeting": "Hi, I'm Pearl. I can help you pick a shower type, plan the timeline, or get your condo board's OK. What are you working on?",
+  "bubble": "Planning a new shower? I'm Pearl. Ask me.",
+  "colors": {
+   "skin": "#d9a47e",
+   "hair": "#f2efe9",
+   "outfit": "#1e3a8a",
+   "accent": "#f59e0b"
+  },
+  "hairStyle": "curly",
+  "accessory": "apron",
+  "faceShape": "oval"
+ },
+ "phone": "1-888-779-2284",
+ "quoteUrl": "/#quote-box",
+ "quickReplies": [
+  "Tile or panels?",
+  "How long does it take?",
+  "Condo HOA approval",
+  "How do quotes work?",
+  "Talk to a person"
+ ],
+ "fallbackReplies": [
+  "Tile or panels?",
+  "How long does it take?",
+  "Condo HOA approval",
+  "Talk to a person"
+ ],
+ "siteKB": [
+  {
+   "id": "sh-types",
+   "patterns": [
+    "tile or panels",
+    "which shower type",
+    "acrylic vs tile",
+    "solid surface shower",
+    "compare shower types"
+   ],
+   "answer": "Acrylic and panel systems go in fast and are easy to clean. Tile gives the most design choice but takes longer. Use the picker and table on our <a href=\"/\">shower type comparison</a>.",
+   "followups": [
+    "How long does it take?"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "sh-time",
+   "patterns": [
+    "how long does it take",
+    "how many days shower remodel",
+    "one day shower",
+    "time without a shower"
+   ],
+   "answer": "About 1 to 2 days for an acrylic or panel system once materials are on site, and about 1 to 3 weeks for custom tile. See <a href=\"/how-long-does-a-shower-remodel-take/\">how long a shower remodel takes</a>.",
+   "followups": [
+    "Tile or panels?"
+   ]
+  },
+  {
+   "id": "sh-condo",
+   "patterns": [
+    "condo hoa approval",
+    "condo shower remodel",
+    "board approval shower",
+    "alteration request"
+   ],
+   "answer": "Read your declaration and rules, then send one complete packet: scope, products, waterproofing method, contractor license and insurance, dates. Our <a href=\"/condo-shower-remodel-hoa-approval/\">condo shower approval guide</a> walks through it.",
+   "followups": [
+    "Can the HOA say no?",
+    "Who owns the pipes?"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "sh-hoa-no",
+   "patterns": [
+    "can the hoa say no",
+    "hoa refused accessible shower",
+    "reasonable modification condo",
+    "fair housing shower"
+   ],
+   "answer": "If the change is needed because of a disability, the Fair Housing Act says the association can't unreasonably refuse a reasonable modification. It can ask for approval, a description and permits. See the HUD/DOJ table in our <a href=\"/condo-shower-remodel-hoa-approval/\">condo guide</a>.",
+   "followups": [
+    "Condo HOA approval"
+   ]
+  },
+  {
+   "id": "sh-pipes",
+   "patterns": [
+    "who owns the pipes",
+    "common elements",
+    "riser",
+    "drain stack condo"
+   ],
+   "answer": "Your declaration decides. Often the fixtures and finishes are yours, while main risers, stacks and the slab belong to the association. See the ownership table in our <a href=\"/condo-shower-remodel-hoa-approval/\">condo guide</a>.",
+   "followups": [
+    "Condo HOA approval"
+   ]
+  },
+  {
+   "id": "sh-leak",
+   "patterns": [
+    "leak into unit below",
+    "waterproofing condo",
+    "flood test"
+   ],
+   "answer": "Boards worry most about leaks. Name the waterproofing method in your request, and ask whether a flood test is done before walls close. A one-piece base removes most seams. Check with your insurance agent too.",
+   "followups": [
+    "Condo HOA approval"
+   ]
+  },
+  {
+   "id": "sh-curbless-condo",
+   "patterns": [
+    "curbless shower condo",
+    "no step shower condo",
+    "roll in shower apartment"
+   ],
+   "answer": "A fully curbless shower in a concrete building may mean cutting a slab the association owns. A low-threshold base that fits the old tub space is often easier to get approved.",
+   "followups": [
+    "Condo HOA approval"
+   ]
+  },
+  {
+   "id": "sh-hidden",
+   "patterns": [
+    "hidden costs",
+    "surprise costs",
+    "what adds cost"
+   ],
+   "answer": "Common surprises are rot or water damage behind the old walls, moving the drain or valve, and special-order glass. The homepage lists the three most common hidden costs.",
+   "followups": [
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "sh-measure",
+   "patterns": [
+    "what to measure",
+    "measure my shower",
+    "shower size"
+   ],
+   "answer": "Measure the opening width, depth and height, and photograph the valve, the drain and the floor at the threshold. Photos let us give a virtual quote: {quote}.",
+   "followups": [
+    "Send photos?"
+   ]
+  },
+  {
+   "id": "sh-cost",
+   "patterns": [
+    "how much does a shower remodel cost",
+    "shower replacement price",
+    "shower cost"
+   ],
+   "answer": "The homepage shows published third-party cost ranges by shower type. Aging Safely Baths doesn't publish installed prices; call {phone} or use {quote} for a free, itemized quote.",
+   "followups": [
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "sh-tile-wait",
+   "patterns": [
+    "grout cure",
+    "when can i use my tile shower",
+    "tile shower wait"
+   ],
+   "answer": "Follow the grout maker's data sheet. One common grout calls for 7 days before intermittent water exposure. Details are in our <a href=\"/how-long-does-a-shower-remodel-take/\">timeline guide</a>.",
+   "followups": [
+    "How long does it take?"
+   ]
+  },
+  {
+   "id": "sh-older",
+   "patterns": [
+    "shower for elderly parent",
+    "shower for seniors",
+    "low step shower"
+   ],
+   "answer": "For an older adult, look for a low entry, a seat, grab bars on solid backing, a handheld shower and a pressure-balancing valve. No shower can remove all fall risk; ask a doctor or OT what fits.",
+   "followups": [
+    "Condo HOA approval",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "sh-insurance",
+   "patterns": [
+    "condo insurance",
+    "ho6",
+    "who pays for a leak"
+   ],
+   "answer": "Ask your agent what your unit owner's policy covers if a new shower leaks below, and ask management about the master policy deductible.",
+   "followups": [
+    "Condo HOA approval"
+   ]
+  },
+  {
+   "id": "sh-renter",
+   "patterns": [
+    "i rent",
+    "landlord shower",
+    "renter grab bars"
+   ],
+   "answer": "Renters with a disability can ask the landlord for a reasonable modification at their own cost; the landlord may require some interior changes to be restored when you move out, where reasonable.",
+   "followups": [
+    "Can the HOA say no?"
+   ]
+  },
+  {
+   "id": "sh-glass",
+   "patterns": [
+    "glass door",
+    "shower door",
+    "curtain or glass"
+   ],
+   "answer": "Glass is usually measured after the walls are finished, which can add days. A curtain or a half panel works well with low-entry showers and seats.",
+   "followups": [
+    "How long does it take?"
+   ]
+  }
+ ]
+}
