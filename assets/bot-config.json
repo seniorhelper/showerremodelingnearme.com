@@ -219,6 +219,24 @@
    "followups": [
     "How long does it take?"
    ]
+  },
+  {
+   "id": "n-oneday",
+   "patterns": [
+    "one day shower",
+    "one day remodel",
+    "shower in a day"
+   ],
+   "answer": "A one-day job usually means a new base and panels on the same drain. See <a href=\"/one-day-shower-remodel/\">what the day includes and leaves out</a>."
+  },
+  {
+   "id": "n-fiberglass",
+   "patterns": [
+    "fiberglass shower",
+    "cracked shower floor",
+    "one piece shower"
+   ],
+   "answer": "One-piece units are cut out in sections, and a base with wall panels goes back in. Our <a href=\"/replace-fiberglass-shower/\">fiberglass replacement guide</a> has the measuring list."
   }
  ]
 }
