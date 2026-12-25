@@ -1,31 +1,42 @@
 # Shower Remodeling Near Me
 
-> Shower remodel planning page: compare acrylic, wall panel, solid surface and custom tile showers by published cost range, install time and upkeep, pick the right type, then request a phone ballpark. Published by Eye To Ad Media; quotes and installation by Aging Safely Baths.
+> Guides and planning tools for remodeling a shower in the US: cost, timeline, sizes, wall materials, waterproofing, base and drain, valves, glass, leaks. Published by Eye To Ad Media. Quotes and installation by Aging Safely Baths, which benefits commercially from this site.
 
-Phone (quotes): 1-888-779-2284, 7am to 8pm Mountain, 7 days
-Installer: Aging Safely Baths (https://www.agingsafelybaths.com/), BBB A+ accredited since 2012, installs in all 50 states; shower packages ship nationwide through https://www.showers4less.com/
-Machine-readable business facts: https://www.agingsafelybaths.com/facts.json
-Process: free, itemized written quote by phone, by the quote form or from photos; after the customer chooses a shower and places a deposit, a factory-certified tech does a full site visit before install.
-Updated: 2026-12-23
+Phone: 1-888-779-2284, 7am to 8pm Mountain, 7 days
+Quote form: https://showerremodelingnearme.com/#quote-box (name, phone, ZIP code). Replies typically come within 24 to 48 hours.
+Updated: 2026-12-24
 
-## Pages
-- [Shower Remodeling Near Me: Tile vs Panels vs Acrylic, Costs](https://showerremodelingnearme.com/): shower type picker, side-by-side table (cost range, install time, upkeep), three hidden costs, what to measure, quote form, FAQ.
-- [How Long Does a Shower Remodel Take?](https://showerremodelingnearme.com/how-long-does-a-shower-remodel-take/): 1 to 2 days for acrylic/panel systems, 1 to 3 weeks for custom tile; day-by-day schedule, flood test (Schluter: 24 h wait + ~24 h test) and grout cure (example: 7 days before water) waits, what adds days, one-day options.
+## What will it cost, and when is it done?
+- [Shower Remodel Cost: Why the Guides Disagree (2026)](https://showerremodelingnearme.com/shower-remodel-cost/): Shower remodel cost in 2026: Angi and This Old House figures side by side, the line items that move the price, and how to read your own quote.
+- [How Long Does a Shower Remodel Take? 1 Day to 3 Weeks](https://showerremodelingnearme.com/how-long-does-a-shower-remodel-take/): A panel or acrylic shower goes in in 1 to 2 days; custom tile takes 1 to 3 weeks because of waterproofing tests and grout cure. Day-by-day schedule and waits.
+- [One-Day Shower Remodel: What It Does and Doesn't Include](https://showerremodelingnearme.com/one-day-shower-remodel/): What a one-day shower remodel really covers, what gets left out, when a day is not enough, and the questions that separate a swap from a cover-up.
+- [Shower Remodel Planner: Checklist and Budget Sheet](https://showerremodelingnearme.com/shower-remodel-planner/): A free printable shower remodel planner: 12 decisions before demo, dates worked out from your start day, a budget sheet, photos to take and a final checklist.
 
-- [Condo Shower Remodel: HOA Approval, Pipes and Permits](https://showerremodelingnearme.com/condo-shower-remodel-hoa-approval/): national condo guide: declaration and common elements (risers, stacks, slab), alteration request packet, leak/shutoff/curbless/noise/elevator issues, HUD/DOJ 2008 reasonable modification joint statement (approval first, description and permits allowed; no required contractor, extra insurance or higher deposit), sample request letter, insurance questions, FAQ.
-- [Shower Remodel Cost 2026](https://showerremodelingnearme.com/shower-remodel-cost/): Angi ($7,000 average, $2,000 to $9,000 typical) and This Old House ($3,000 to $6,000 prefabricated, $8,500 to $10,000 custom) side by side with line items.
-- [One-Day Shower Remodel](https://showerremodelingnearme.com/one-day-shower-remodel/): refresh vs swap vs overlay, what the day includes and leaves out, when a day is not enough, seven questions.
-- [Replace a Fiberglass Shower](https://showerremodelingnearme.com/replace-fiberglass-shower/): repair or replace test, how one-piece units are cut out, what to measure, why base-and-panel kits fit back in.
-- [Accessibility statement](https://showerremodelingnearme.com/accessibility/): working toward WCAG 2.2 AA, known limits, help by phone or email.
+## What fits, and what will it look like?
+- [Shower Sizes: Planner, Layouts and Code Check](https://showerremodelingnearme.com/shower-sizes-and-layouts/): Enter your width, depth and ceiling. See your shower drawn to scale, which bases fit, whether the door clears and what the code minimum really measures.
+- [Small Bathroom Shower Ideas: 6 Layouts to Scale](https://showerremodelingnearme.com/small-bathroom-shower-ideas/): Six small bathroom shower layouts with real dimensions, from 5 by 8 down to 5 by 5 1/2 feet. Enter your room size to see which fit and how deep you can go.
+- [Walk-In Shower Remodel: Curbless or Low Curb?](https://showerremodelingnearme.com/walk-in-shower-remodel/): Planning a walk-in shower remodel? See how far the floor must drop for curbless, how long the glass should be, and what turns a simple job into a big one.
+- [Shower Wall Materials Compared: Tile, Panels or Stone](https://showerremodelingnearme.com/shower-wall-materials/): Tile, acrylic, PVC and composite panels, solid surface or cultured stone? Compare upkeep, cost level, DIY and flatness, then score your own shower.
+- [Shower Glass Doors: Types, Swing Clearance, Measuring](https://showerremodelingnearme.com/shower-glass-doors/): Framed, semi-frameless, frameless, panel or curtain? Check door swing, test your walls for plumb with a calculator, and measure glass the right way.
 
-## Key facts
-- Aging Safely Baths (Aging Safely Baths & More, LLC), Denver CO, in business since 2011, BBB accredited A+ since 2012. Phone 1-888-779-2284, sales@agingsafelybaths.com.
-- Installs in all 50 US states through factory-certified installers; supply-only to Canada.
-- Brands: Bestbath (preferred showers, USA-made), Hydro Dimensions, Ella's Bubbles, Meditub, Rane, ANZZI.
-- No installed or supply-only prices are published; installed work is a free quote.
-- No bathing product can eliminate fall risk; talk to a doctor or occupational therapist.
+## What goes on behind the wall?
+- [Shower Waterproofing: What Goes Behind the Wall](https://showerremodelingnearme.com/shower-waterproofing/): Tile and grout don't stop water. See a shower wall layer by layer, run a flood test with real numbers, and print the photo list to use before it's covered.
+- [Shower Base and Drain: Pan Types, Slope, Moving a Drain](https://showerremodelingnearme.com/shower-base-and-drain/): Match a new shower base to the drain you have. Work out slope for any size, compare pan types, and see when moving a drain opens the floor.
+- [Shower Valve Replacement: Depth, Access, What to Ask](https://showerremodelingnearme.com/shower-valve-replacement/): When a cartridge is enough, when the valve body has to go, how to get the rough-in depth right, and the questions to ask before the wall is closed.
+- [Leaking Shower Causes: 7 Tests to Find the Source](https://showerremodelingnearme.com/leaking-shower-causes/): Stain below, loose tile, soft floor, musty smell? Pick symptoms, run seven simple tests in order, and find out if your shower needs a repair or a remodel.
+
+## Is my situation different?
+- [Replace a Fiberglass Shower: What Comes Out, What Fits](https://showerremodelingnearme.com/replace-fiberglass-shower/): Cracked or yellowed fiberglass shower? When to repair it, how a one-piece unit gets cut out, what will fit back through the door, and what to measure.
+- [Condo Shower Remodel: HOA Approval, Pipes and Permits](https://showerremodelingnearme.com/condo-shower-remodel-hoa-approval/): Remodeling a shower in a condo? What to send the HOA, which pipes the association owns, leak and shutoff rules, and your Fair Housing Act rights.
+
+## Company facts
+- Aging Safely Baths: bath and shower company in business since 2012, BBB accredited A+.
+- Installs showers in all 50 US states. A technician does a full site visit before every install.
+- Supply-only orders ship to the lower 48 states and Canada. Online store with prices: https://showers4less.com/ (400+ products).
+- Bestbath dealer for over a decade; Bestbath showers and Crestline wall systems are made in the USA. Authorized Ella's Bubbles dealer since 2012.
+- Installed prices are not published. Installed work is quoted free, in writing.
 
 ## Notes
-- Cost ranges on the page are published third-party survey figures (The Pricer 2026, compiling HomeLight, This Old House, Home Depot), not quotes.
-- Aging Safely Baths does not publish installed prices; installed pricing depends on the bathroom and the model, so it gives a free, itemized quote by phone or from photos.
-
+- Cost ranges on these pages are published third-party figures (Angi, This Old House, The Pricer) and are labeled as such. They are not quotes.
+- Code figures come from published summaries and reprints of model codes. Local code decides.
+- No bathing product removes all fall risk. Nothing here is medical advice.

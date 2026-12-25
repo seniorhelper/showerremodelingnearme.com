@@ -20,11 +20,11 @@
     }
   ],
   "name": "Shower Remodeling Near Me",
-  "short_name": "Shower Remodeling Near Me",
+  "short_name": "Shower Remodel",
   "id": "/",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#1e3a8a"
+  "theme_color": "#19b8c9"
 }

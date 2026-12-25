@@ -3,11 +3,11 @@
   "name": "Pearl",
   "role": "Shower planning helper",
   "greeting": "Hi, I'm Pearl. I can help you pick a shower type, plan the timeline, or get your condo board's OK. What are you working on?",
-  "bubble": "Planning a new shower? I'm Pearl. Ask me.",
+  "bubble": "Not sure where to start? I'm Pearl. Ask me about your shower.",
   "colors": {
    "skin": "#d9a47e",
    "hair": "#f2efe9",
-   "outfit": "#1e3a8a",
+   "outfit": "#07485a",
    "accent": "#f59e0b"
   },
   "hairStyle": "curly",
@@ -17,10 +17,10 @@
  "phone": "1-888-779-2284",
  "quoteUrl": "/#quote-box",
  "quickReplies": [
+  "Where do I start?",
   "Tile or panels?",
   "How long does it take?",
-  "Condo HOA approval",
-  "How do quotes work?",
+  "My shower is leaking",
   "Talk to a person"
  ],
  "fallbackReplies": [
@@ -103,8 +103,7 @@
    "id": "sh-leak",
    "patterns": [
     "leak into unit below",
-    "waterproofing condo",
-    "flood test"
+    "waterproofing condo"
    ],
    "answer": "Boards worry most about leaks. Name the waterproofing method in your request, and ask whether a flood test is done before walls close. A one-piece base removes most seams. Check with your insurance agent too.",
    "followups": [
@@ -237,6 +236,128 @@
     "one piece shower"
    ],
    "answer": "One-piece units are cut out in sections, and a base with wall panels goes back in. Our <a href=\"/replace-fiberglass-shower/\">fiberglass replacement guide</a> has the measuring list."
+  },
+  {
+   "id": "g-size",
+   "patterns": [
+    "smallest shower",
+    "minimum shower size",
+    "standard shower sizes",
+    "will a shower fit",
+    "shower dimensions"
+   ],
+   "answer": "The model code most US cities start from asks for 900 square inches and no side under 30 inches, measured inside the finished walls. 36 by 36 feels far better. Draw yours to scale with the <a href=\"/shower-sizes-and-layouts/\">size planner</a>. Your local code decides.",
+   "followups": [
+    "Small bathroom ideas"
+   ]
+  },
+  {
+   "id": "g-small",
+   "patterns": [
+    "small bathroom ideas",
+    "tiny bathroom shower",
+    "small bathroom shower"
+   ],
+   "answer": "Check what the door hits before you pick a size. <a href=\"/small-bathroom-shower-ideas/\">Six small layouts</a> are drawn to scale with real dimensions.",
+   "followups": [
+    "Smallest shower?"
+   ]
+  },
+  {
+   "id": "g-leak",
+   "patterns": [
+    "my shower is leaking",
+    "stain on ceiling below shower",
+    "find a shower leak",
+    "leaking shower",
+    "soft floor by shower"
+   ],
+   "answer": "Find the source before anyone opens a wall. <a href=\"/leaking-shower-causes/\">Seven simple tests</a> run in order and tell you if it points to a repair or a remodel.",
+   "followups": [
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "g-water",
+   "patterns": [
+    "waterproofing",
+    "flood test",
+    "is tile waterproof",
+    "what goes behind shower tile",
+    "backer board"
+   ],
+   "answer": "Tile and grout don't stop water. The layer behind them does. See the <a href=\"/shower-waterproofing/\">waterproofing guide</a> for the wall layer by layer and a flood test you can ask for.",
+   "followups": [
+    "Tile or panels?"
+   ]
+  },
+  {
+   "id": "g-base",
+   "patterns": [
+    "shower base",
+    "shower pan",
+    "drain location",
+    "move the drain",
+    "shower slope"
+   ],
+   "answer": "Start with the drain you have. A base that matches it keeps the floor closed and the price down. The <a href=\"/shower-base-and-drain/\">base and drain guide</a> has a match check and a slope calculator.",
+   "followups": [
+    "Smallest shower?"
+   ]
+  },
+  {
+   "id": "g-valve",
+   "patterns": [
+    "shower valve",
+    "replace shower valve",
+    "water temperature jumps",
+    "cartridge",
+    "pressure balancing valve"
+   ],
+   "answer": "If the wall is open, that's the cheapest day to replace an old valve body. The <a href=\"/shower-valve-replacement/\">valve guide</a> shows when a cartridge is enough.",
+   "followups": [
+    "What adds cost?"
+   ]
+  },
+  {
+   "id": "g-door",
+   "patterns": [
+    "glass door",
+    "frameless or framed",
+    "shower door size",
+    "sliding shower door"
+   ],
+   "answer": "Measure how far the walls lean before you measure width. <a href=\"/shower-glass-doors/\">The glass door guide</a> checks swing clearance and compares framed, semi-frameless and frameless.",
+   "followups": [
+    "What adds cost?"
+   ]
+  },
+  {
+   "id": "g-walkin",
+   "patterns": [
+    "walk in shower",
+    "curbless shower",
+    "no curb shower",
+    "low curb"
+   ],
+   "answer": "Curbless is a floor project first: the slope has to drop below the bathroom floor. A low curb is simpler. See <a href=\"/walk-in-shower-remodel/\">walk-in shower remodels</a>.",
+   "followups": [
+    "Smallest shower?"
+   ]
+  },
+  {
+   "id": "g-plan",
+   "patterns": [
+    "checklist",
+    "planner",
+    "where do i start",
+    "budget sheet",
+    "how do i plan"
+   ],
+   "answer": "Use the <a href=\"/shower-remodel-planner/\">free planner</a>: 12 decisions, dates worked out from your start day, and a budget sheet you can print.",
+   "followups": [
+    "How long does it take?"
+   ]
   }
  ]
 }

@@ -403,6 +403,8 @@
   function hideBubble(perm) { if (bubble) { bubble.remove(); bubble = null; } if (perm) { store(P + "greeted", "1"); } }
   function maybeBubble() {
     if (store(P + "greeted") || store(P + "closed") || sstore(P + "hist")) { return; }
+    var top = document.querySelector(".hero");
+    if (top && top.getBoundingClientRect().bottom > innerHeight * 0.45) { addEventListener("scroll", function f() { if (top.getBoundingClientRect().bottom <= innerHeight * 0.45) { removeEventListener("scroll", f); maybeBubble(); } }, { passive: true }); return; }
     store(P + "greeted", "1");
     setTimeout(function () {
       if (!dlg || !dlg.hidden) { return; }

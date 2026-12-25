@@ -1,0 +1,15 @@
+.art ul.tick{list-style:none;padding:0;margin:16px 0}
+.art ul.tick li{margin:0;border-bottom:1px solid var(--line)}
+.tick label{display:flex;gap:14px;align-items:flex-start;padding:12px 0;cursor:pointer;min-height:48px}
+.tick input{margin-top:2px}
+.tick input:checked+span{color:var(--muted)}
+.tick input:checked+span b{text-decoration:line-through}
+.bud th,.bud td{padding:8px 10px;vertical-align:middle}
+.bud td{width:27%}
+.bud input{min-width:84px;text-align:right}
+@media(max-width:480px){.bud th,.bud td{padding:7px 6px}.bud td{width:28%}.bud input{min-width:0;padding:8px 6px}}
+.dates{list-style:none;padding:0!important;margin:12px 0 0}
+.dates li{display:grid;grid-template-columns:minmax(118px,auto) 1fr;gap:14px;margin:0!important;padding:9px 0;border-top:1px solid var(--line)}
+.dates b{color:var(--deep)}
+@media print{.lead .btns,#savebar,.toc,.cta-band,.related,.src,.faq,#questions{display:none}.tick li,.bud tr{break-inside:avoid}body{font-size:12pt}.art{padding:0}.tick input:checked+span b{text-decoration:none}}
+@media(max-width:560px){.dates li{grid-template-columns:1fr;gap:0}}

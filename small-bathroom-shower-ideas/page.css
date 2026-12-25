@@ -1,0 +1,9 @@
+.art ul.layouts{list-style:none;padding:0;margin:20px 0;display:grid;gap:22px}
+@media(min-width:720px){.art ul.layouts{grid-template-columns:1fr 1fr}}
+.art .lay{margin:0;border:1px solid var(--line);border-radius:14px;padding:18px;background:#fff}
+.lay h3{margin:0 0 10px}.lay svg{display:block;width:100%;max-width:380px;margin:0 auto 14px;height:auto}
+.lay p:last-child{margin-bottom:0}
+.lay .fit{display:block;margin:0 0 12px;padding:8px 12px;border-radius:8px;font-weight:700;background:#e6f4ea;color:#14522b}
+.lay .fit[hidden]{display:none}
+.lay.no{background:#fafafa}.lay.no .fit{background:#fff3f1;color:#8f1d14}
+@media print{.lay{break-inside:avoid}}
